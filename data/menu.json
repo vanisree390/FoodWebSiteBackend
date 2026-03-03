@@ -1,0 +1,229 @@
+{
+  "menu": [
+    {
+      "categoryName": "Pizza",
+      "items": [
+        {
+          "foodName": "Margherita",
+          "img": "/images/mpizza.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 12,
+          "description": "Classic cheese and tomato pizza"
+        },
+        {
+          "foodName": "Pepperoni",
+          "img": "/images/ppizza.jpg",
+          "quantity": 1,
+          "halfOrFull": "Half",
+          "totalPrice": 8,
+          "description": "Loaded with pepperoni slices"
+        },
+        {
+          "foodName": "Veggie Delight",
+          "img": "/images/vpizza.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 14,
+          "description": "Fresh mixed vegetable topping"
+        },
+        {
+          "foodName": "BBQ Chicken",
+          "img": "/images/bpizza.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 15,
+          "description": "Grilled chicken with BBQ sauce"
+        },
+        {
+          "foodName": "Cheese Burst",
+          "img": "/images/cpizza.jpg",
+          "quantity": 1,
+          "halfOrFull": "Half",
+          "totalPrice": 9,
+          "description": "Extra melted cheese filling"
+        }
+      ]
+    },
+    {
+      "categoryName": "Burgers",
+      "items": [
+        {
+          "foodName": "Veg Burger",
+          "img": "/images/vegb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 6,
+          "description": "Crispy vegetable patty"
+        },
+        {
+          "foodName": "Chicken Burger",
+          "img": "/images/chickenb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 8,
+          "description": "Juicy chicken patty"
+        },
+        {
+          "foodName": "Cheese Burger",
+          "img": "/images/cheeseb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 7,
+          "description": "Burger with extra cheese slice"
+        },
+        {
+          "foodName": "Double Patty Burger",
+          "img": "/images/pattyb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 10,
+          "description": "Two layered patties"
+        },
+        {
+          "foodName": "Paneer Burger",
+          "img": "/images/paneerb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 9,
+          "description": "Grilled paneer filling"
+        }
+      ]
+    },
+    {
+      "categoryName": "Pasta",
+      "items": [
+        {
+          "foodName": "White Sauce Pasta",
+          "img": "/images/whitep.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 11,
+          "description": "Creamy white sauce pasta"
+        },
+        {
+          "foodName": "Red Sauce Pasta",
+          "img": "/images/redp.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 10,
+          "description": "Tangy tomato sauce pasta"
+        },
+        {
+          "foodName": "Mix Sauce Pasta",
+          "img": "/images/mixp.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 12,
+          "description": "Combination of red and white sauce"
+        },
+        {
+          "foodName": "Alfredo Pasta",
+          "img": "/images/redp.jpg",
+          "quantity": 1,
+          "halfOrFull": "Half",
+          "totalPrice": 9,
+          "description": "Rich alfredo creamy pasta"
+        },
+        {
+          "foodName": "Cheesy Pasta",
+          "img": "/images/cheesep.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 13,
+          "description": "Loaded with melted cheese"
+        }
+      ]
+    },
+    {
+      "categoryName": "Beverages",
+      "items": [
+        {
+          "foodName": "Cold Coffee",
+          "img": "/images/coffeeb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 5,
+          "description": "Chilled coffee with milk"
+        },
+        {
+          "foodName": "Lemon Juice",
+          "img": "/images/lemonb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 3,
+          "description": "Fresh lemon drink"
+        },
+        {
+          "foodName": "Milkshake",
+          "img": "/images/milkb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 6,
+          "description": "Thick flavored milkshake"
+        },
+        {
+          "foodName": "Soft Drink",
+          "img": "/images/softb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 4,
+          "description": "Carbonated cold drink"
+        },
+        {
+          "foodName": "Green Tea",
+          "img": "/images/grrentb.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 2,
+          "description": "Healthy hot green tea"
+        }
+      ]
+    },
+    {
+      "categoryName": "Desserts",
+      "items": [
+        {
+          "foodName": "Chocolate Cake",
+          "img": "/images/chocolated.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 7,
+          "description": "Soft chocolate layered cake"
+        },
+        {
+          "foodName": "Vanilla Ice Cream",
+          "img": "/images/vanilla.jpg",
+          "quantity": 1,
+          "halfOrFull": "Half",
+          "totalPrice": 4,
+          "description": "Classic vanilla scoop"
+        },
+        {
+          "foodName": "Brownie",
+          "img": "/images/brownied.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 5,
+          "description": "Warm chocolate brownie"
+        },
+        {
+          "foodName": "Gulab Jamun",
+          "img": "/images/gulabd.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 3,
+          "description": "Sweet syrup soaked dessert"
+        },
+        {
+          "foodName": "Cheesecake",
+          "img": "/images/cheesed.jpg",
+          "quantity": 1,
+          "halfOrFull": "Full",
+          "totalPrice": 8,
+          "description": "Creamy baked cheesecake"
+        }
+      ]
+    }
+  ]
+}
